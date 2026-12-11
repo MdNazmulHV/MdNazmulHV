@@ -45,3 +45,9 @@ I am a BBA student, not a traditional developer. I vibe code with AI tools to de
 | ELS MBSTU | English Language Society of MBSTU website | https://elsmbstu.qzz.io |
 
 আমি টাঙ্গাইল থেকে, MBSTU তে BBA Management পড়ছি। AI দিয়ে vibe coding করে মানুষের উপকারে লাগে এমন tools আর websites বানাই।
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/mdnazmulhv/)
+[![Shafol](https://img.shields.io/badge/Shafol-Visit-gold)](https://shafol.dpdns.org)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-green)](https://wa.me/8801521749687)
