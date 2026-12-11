@@ -33,3 +33,15 @@ I am a BBA student, not a traditional developer. I vibe code with AI tools to de
 
 - LinkedIn: https://www.linkedin.com/in/mdnazmulhv/
 - WhatsApp: https://wa.me/8801521749687
+
+## Featured projects
+
+| Project | What it does | Link |
+| --- | --- | --- |
+| Shafol | Websites for businesses with no online presence | https://shafol.dpdns.org |
+| Muse AI Auto Allow | Auto-clicks Always Allow on Muse AI prompts | https://github.com/MdNazmulHV/muse-ai-auto-allow |
+| XIRUS Maps Extractor | Extract photos and videos from Google Maps | https://github.com/MdNazmulHV/XIRUS-Maps-Extractor |
+| XIRUS JobHarvest PRO | Collect and organise job posts faster | https://github.com/MdNazmulHV/XIRUS-JobHarvest-PRO |
+| ELS MBSTU | English Language Society of MBSTU website | https://elsmbstu.qzz.io |
+
+আমি টাঙ্গাইল থেকে, MBSTU তে BBA Management পড়ছি। AI দিয়ে vibe coding করে মানুষের উপকারে লাগে এমন tools আর websites বানাই।
