@@ -17,7 +17,7 @@ Social Media and Digital Marketing Associate, Bemantech.
 - Muse AI Auto Allow: https://github.com/MdNazmulHV/muse-ai-auto-allow
 - XIRUS Maps Extractor: https://github.com/MdNazmulHV/XIRUS-Maps-Extractor
 - XIRUS JobHarvest PRO: https://github.com/MdNazmulHV/XIRUS-JobHarvest-PRO
-- Shafol Web: https://github.com/MdNazmulHV/shafol-web
+- Shafol Web: https://github.com/MdNazmulHV/shafol
 
 ## How I build
 
