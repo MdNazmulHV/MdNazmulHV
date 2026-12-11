@@ -18,6 +18,16 @@ Social Media and Digital Marketing Associate, Bemantech.
 - XIRUS JobHarvest PRO: https://github.com/MdNazmulHV/XIRUS-JobHarvest-PRO
 - Shafol Web: https://github.com/MdNazmulHV/shafol-web
 
+## How I build
+
+I am a BBA student, not a traditional developer. I vibe code with AI tools to design, build and ship websites and tools that help people. I check the result by hand before I share it.
+
+## Current focus
+
+- Shafol, bringing offline shops online
+- English Language Society of MBSTU
+- Small tools that save people time
+
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/mdnazmulhv/
