@@ -1,4 +1,5 @@
 # Md. Nazmul Hasan Bhuiyan
+![Followers](https://img.shields.io/github/followers/MdNazmulHV) ![Stars](https://img.shields.io/github/stars/MdNazmulHV) ![Profile views](https://komarev.com/ghpvc/?username=MdNazmulHV)
 
 Tangail, Bangladesh. BBA Management, MBSTU, final year.
 
